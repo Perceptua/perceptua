@@ -54,7 +54,7 @@ html {
 	overflow-y: scroll;
 	background-color: var(--bg);
 	font-family: "Palatino Linotype", "Book Antiqua", Palatino, serif;
-	font-size: small;
+	font-size: 100%; /* the browser default, normally 16px */
 	word-wrap: break-word;
 	text-align: center;
 	color: var(--text);
@@ -153,6 +153,7 @@ header > a {
 .header-icons {
 	grid-column: 3;
 	justify-self: end;
+	white-space: nowrap;
 }
 
 /* Icon controls stay quiet: light brand color, no button chrome. */
@@ -220,10 +221,25 @@ html:not(.js) .js-only {
 	text-align: left;
 }
 
-.hanging {
+/* Verse lines hang, so a line that wraps on a narrow screen still reads as one. */
+.verse p {
 	text-indent: -1em;
 	margin: 0.25em 0em;
 	padding-left: 1em;
+}
+
+/* Poems written in a ```verse block (see eleventy.config.js). */
+.verse {
+	margin: 1em 0;
+	text-align: left;
+}
+
+.stanza {
+	break-inside: avoid;
+}
+
+.stanza + .stanza {
+	margin-top: 1.75em;
 }
 
 .epigraph {
@@ -252,17 +268,9 @@ html:not(.js) .js-only {
 	margin: 0;
 }
 
+/* Plays written in a ```play block (see eleventy.config.js). */
 .play {
-	margin-top: 3em;
 	text-align: left;
-}
-
-.scene-title {
-	margin: 2.5em 0 0.75em 0;
-	text-align: center;
-	font-weight: bold;
-	font-style: italic;
-	font-size: 1.15em;
 }
 
 .personae {
@@ -272,17 +280,42 @@ html:not(.js) .js-only {
 	padding: 0;
 }
 
+/* Name on the left, description on the right, dots between. Each half draws the
+   dots on its own side, so they meet in the middle on one line; if the halves
+   don't fit, the description wraps and the dots run on to the second line. */
 .personae li {
 	display: flex;
-	align-items: baseline;
+	flex-wrap: wrap;
 	margin: 0.25em 0;
 }
 
-.personae .leader {
-	flex: 1;
-	min-width: 1em;
-	margin: 0 0.5em;
+.personae li > * {
+	display: flex;
+	flex: 1 1 auto;
+	align-items: baseline;
+}
+
+.personae li > :first-child {
+	white-space: nowrap;
+}
+
+.personae li > :last-child {
+	text-align: right;
+}
+
+.personae li > :first-child::after, .personae li > :last-child::before {
+	content: "";
+	flex: 1 0 auto;
+	width: 0.5em; /* the fewest dots; a width, so it counts toward whether the halves fit */
 	border-bottom: 1px dotted var(--rule);
+}
+
+.personae li > :first-child::after {
+	margin-left: 0.5em;
+}
+
+.personae li > :last-child::before {
+	margin-right: 0.5em;
 }
 
 .speech {
@@ -295,17 +328,18 @@ html:not(.js) .js-only {
 	letter-spacing: 0.05em;
 }
 
-.speech .hanging {
-	margin-left: 1.5em;
+.speech .verse {
+	margin: 0 0 0 1.5em;
 }
 
 .stage-direction {
 	margin: 0.75em 0 0.75em 3em;
+	text-align: right;
 	font-style: italic;
 }
 
 .stage-direction.opening {
-	margin: 0 0 1.5em 0;
+	margin: 1em 0 1.5em 0;
 	text-align: center;
 }
 
@@ -321,7 +355,7 @@ html:not(.js) .js-only {
     justify-content: center;
     flex-direction: column;
     flex-wrap: wrap;
-    height: 200px;
+    min-height: 200px;
     width: 50%;
 }
 
@@ -353,6 +387,11 @@ html:not(.js) .js-only {
 	margin: 0.25em;
 }
 
+/* Small enough that a one-word title fits a phone-width card unbroken. */
+.content-card .title {
+	font-size: 1rem;
+}
+
 .content-card:hover {
 	background-color: rgba(49, 90, 135, 0.21);
 }
@@ -382,6 +421,116 @@ html:not(.js) .js-only {
 
 .related-posts {
 	margin-left: 1em;
+}
+
+
+
+/* Sectioned Posts (_layouts/sectioned.html) */
+
+.sections-toggle {
+	display: block;
+	margin: 0 0 0 auto;
+	padding: 0.75em 0;
+	background: none;
+	border: 0;
+	color: var(--link);
+	font: inherit;
+	font-size: 0.85em;
+	cursor: pointer;
+}
+
+.sections-toggle:hover {
+	text-decoration: underline;
+}
+
+.section {
+	border-bottom: 1px solid var(--light);
+}
+
+/* The whole row is the tap target. While its section is open it sticks to the
+   top of the screen, so the reader can see where they are and close it. */
+.section summary {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 1em;
+	padding: 0.75em 0;
+	color: var(--title);
+	list-style: none;
+	cursor: pointer;
+}
+
+.section summary::-webkit-details-marker {
+	display: none;
+}
+
+.section[open] summary {
+	position: sticky;
+	top: 0;
+	z-index: 1;
+	background-color: var(--bg);
+	border-bottom: 1px solid var(--light);
+}
+
+.section summary h3 {
+	margin: 0;
+	font-size: 1.3em;
+	font-weight: normal;
+	line-height: 1.3;
+}
+
+/* A cross in the logo's pen line; it loses its upright when the section opens. */
+.section summary::after {
+	content: "";
+	flex: none;
+	width: 1.1em;
+	height: 1.1em;
+	background:
+		linear-gradient(currentColor, currentColor) center / 100% 1px no-repeat,
+		linear-gradient(currentColor, currentColor) center / 1px 100% no-repeat;
+	transition: background-size 0.2s;
+}
+
+.section[open] summary::after {
+	background-size: 100% 1px, 1px 0%;
+}
+
+.section summary:hover {
+	color: var(--link);
+}
+
+.section summary:focus-visible, .sections-toggle:focus-visible {
+	outline: 2px solid var(--accent);
+	outline-offset: 2px;
+}
+
+.section-body {
+	padding: 0.5em 0 2.5em 0;
+}
+
+.section-body h4 {
+	margin: 3em 0 1em 0;
+	font-size: 1em;
+}
+
+.section-body h4:first-child {
+	margin-top: 1em;
+}
+
+@keyframes section-open {
+	from { opacity: 0; }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+	.section[open] .section-body {
+		animation: section-open 0.25s ease-out;
+	}
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.section summary::after {
+		transition: none;
+	}
 }
 
 

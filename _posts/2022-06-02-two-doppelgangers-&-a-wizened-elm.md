@@ -1,5 +1,6 @@
 ---
 title: Two Doppelgängers & a Wizened Elm
+layout: sectioned
 categories: [Verse]
 description: A one-act play posted on a website.
 keywords: play, drama, verse drama, literature, elm, doppelgänger, Oldenbarnevelt
@@ -27,401 +28,313 @@ Decapitations have been happily infrequent in the annals of our village (one has
 <p>* * * * *</p>
 </div>
 
-<div class="play">
-
-<p class="scene-title">Historiæ Personæ</p>
+## Historiæ Personæ
 
 <ul class="personae">
-<li><b><i>Elm Tree</i></b><span class="leader"></span><span>An Elm Tree</span></li>
-<li><b><i>John de la Vigne</i></b><span class="leader"></span><span>Owner of a Tree Service</span></li>
-<li><b><i>John Doe</i></b><span class="leader"></span><span>A Corpse</span></li>
-<li><b><i>John of Oldenbarnevelt</i></b><span class="leader"></span><span>Doppelgänger to John Doe</span></li>
-<li><b><i>John of Paris</i></b><span class="leader"></span><span>Doppelgänger to John de la Vigne</span></li>
-<li><b><i>Mayor</i></b><span class="leader"></span><span>Mayor of Oldenbarnevelt</span></li>
-<li><b><i>Villagers</i></b><span class="leader"></span><span>Residents of Oldenbarnevelt</span></li>
+<li><b><i>Elm Tree</i></b><span>An Elm Tree</span></li>
+<li><b><i>John de la Vigne</i></b><span>Owner of a Tree Service</span></li>
+<li><b><i>John Doe</i></b><span>A Corpse</span></li>
+<li><b><i>John of Oldenbarnevelt</i></b><span>Doppelgänger to John Doe</span></li>
+<li><b><i>John of Paris</i></b><span>Doppelgänger to John de la Vigne</span></li>
+<li><b><i>Mayor</i></b><span>Mayor of Oldenbarnevelt</span></li>
+<li><b><i>Villagers</i></b><span>Residents of Oldenbarnevelt</span></li>
 </ul>
 
-<p class="scene-title">Scæna Prima</p>
+## Scæna Prima
 
-<p class="stage-direction opening">Mayor & Villagers gathered before Elm Tree. Enter John of Oldenbarnevelt.</p>
+```play
+[Mayor & Villagers gathered before Elm Tree. Enter John of Oldenbarnevelt.]
 
-<div class="speech">
-<p class="speaker">Mayor</p>
-<p class="hanging">I’d say good morning, John.</p>
-</div>
+Mayor
+I’d say good morning, John.
 
-<div class="speech">
-<p class="speaker">Olden</p>
-<p class="hanging">Doubt not it’s good, though blood so ill becomes it.</p>
-</div>
+Olden
+Doubt not it’s good, though blood so ill becomes it.
 
-<div class="speech">
-<p class="speaker">Mayor</p>
-<p class="hanging">Beheaded, John; there’s some here seem to think</p>
-<p class="hanging">the elm tree is our killer.</p>
-</div>
+Mayor
+Beheaded, John; there’s some here seem to think
+the elm tree is our killer.
 
-<div class="speech">
-<p class="speaker">Olden</p>
-<p class="hanging">Detectives?</p>
-</div>
+Olden
+Detectives?
 
-<div class="speech">
-<p class="speaker">Mayor</p>
-<p class="hanging">Not sure their rank or who they’re working for—</p>
-<p class="hanging">they mean to cut it down before they leave.</p>
-</div>
+Mayor
+Not sure their rank or who they’re working for—
+they mean to cut it down before they leave.
 
-<div class="speech">
-<p class="speaker">Olden</p>
-<p class="hanging">There’s wicked men about;</p>
-<p class="hanging">heaven & earth did all last night portend it.</p>
-<p class="hanging">Never the sky was split so many times</p>
-<p class="hanging">but some unsouling horror slipt within.</p>
-</div>
+Olden
+There’s wicked men about;
+heaven & earth did all last night portend it.
+Never the sky was split so many times
+but some unsouling horror slipt within.
 
-<div class="speech">
-<p class="speaker">Mayor</p>
-<p class="hanging">They had me down to see if I knew the man;</p>
-<p class="hanging">strangest thing—had you not called this morning</p>
-<p class="hanging">& given me to think your head still on,</p>
-<p class="hanging">I might have sworn it for the one gone missing—</p>
-</div>
+Mayor
+They had me down to see if I knew the man;
+strangest thing—had you not called this morning
+& given me to think your head still on,
+I might have sworn it for the one gone missing—
 
-<p class="stage-direction">Enter John of Paris with John de la Vigne, a chainsaw on his belt.</p>
+[Enter John of Paris with John de la Vigne, a chainsaw on his belt.]
 
-<div class="speech">
-<p class="speaker">Paris</p>
-<p class="hanging">Stand back, gentlemen.</p>
-</div>
+Paris
+Stand back, gentlemen.
 
-<div class="speech">
-<p class="speaker">Mayor</p>
-<p class="hanging">Excuse me; who are you?</p>
-</div>
+Mayor
+Excuse me; who are you?
 
-<div class="speech">
-<p class="speaker">Paris</p>
-<p class="hanging">John of Paris. Pleasure; now stand back.</p>
-</div>
+Paris
+John of Paris. Pleasure; now stand back.
 
-<div class="speech">
-<p class="speaker">Mayor</p>
-<p class="hanging">Hold on a minute. Who’s your brother here?</p>
-</div>
+Mayor
+Hold on a minute. Who’s your brother here?
 
-<div class="speech">
-<p class="speaker">Paris</p>
-<p class="hanging">He’s John de la Vigne, but we’re no kin.</p>
-</div>
+Paris
+He’s John de la Vigne, but we’re no kin.
 
-<div class="speech">
-<p class="speaker">Mayor</p>
-<p class="hanging">You’re countrymen, at least—two Johns of France.</p>
-</div>
+Mayor
+You’re countrymen, at least—two Johns of France.
 
-<div class="speech">
-<p class="speaker">Paris</p>
-<p class="hanging">No, sir. Monsieur de la Vigne may be</p>
-<p class="hanging">of French extraction, but I’ve not myself</p>
-<p class="hanging">a drop of blood for seven generations</p>
-<p class="hanging">whose seventh part falls short of all-American.</p>
-</div>
+Paris
+No, sir. Monsieur de la Vigne may be
+of French extraction, but I’ve not myself
+a drop of blood for seven generations
+whose seventh part falls short of all-American.
 
-<div class="speech">
-<p class="speaker">Mayor</p>
-<p class="hanging">And yet you’re called of Paris.</p>
-</div>
+Mayor
+And yet you’re called of Paris.
 
-<div class="speech">
-<p class="speaker">Paris</p>
-<p class="hanging">I’m called the ax of clear & present danger;</p>
-<p class="hanging">that tree beside you’s pruned a life today.</p>
-<p class="hanging">It comes down now; unless you’d have me be</p>
-<p class="hanging">a trimmer o’ more than treetrunks, stand you back.</p>
-</div>
+Paris
+I’m called the ax of clear & present danger;
+that tree beside you’s pruned a life today.
+It comes down now; unless you’d have me be
+a trimmer o’ more than treetrunks, stand you back.
 
-<div class="speech">
-<p class="speaker">Olden</p>
-<p class="hanging">What facts approve this swift & capital sentence?</p>
-</div>
+Olden
+What facts approve this swift & capital sentence?
 
-<div class="speech">
-<p class="speaker">Paris</p>
-<p class="hanging">Why, as capital offense; the truth does lie</p>
-<p class="hanging">a little down this path—or most of it.</p>
-<p class="hanging">There’s yet some more remains to be discovered</p>
-<p class="hanging">when our investigation comes to a head.</p>
-<p class="hanging">Now, for the last time, sir, stand back!</p>
-</div>
+Paris
+Why, as capital offense; the truth does lie
+a little down this path—or most of it.
+There’s yet some more remains to be discovered
+when our investigation comes to a head.
+Now, for the last time, sir, stand back!
 
-<p class="stage-direction">John de la Vigne draws chainsaw & approaches Elm Tree. John of Oldenbarnevelt steps before.</p>
+[John de la Vigne draws chainsaw & approaches Elm Tree. John of Oldenbarnevelt steps before.]
 
-<div class="speech">
-<p class="speaker">Olden</p>
-<p class="hanging">This tree has given our village greater days</p>
-<p class="hanging">of noontime shaded dreams than you’ve had seconds</p>
-<p class="hanging">in all your life to swear such falsehoods on it;</p>
-<p class="hanging">the smallest beetle hushed beneath its bark</p>
-<p class="hanging">won’t hear that saw again till I’ve seen proof!</p>
-</div>
+Olden
+This tree has given our village greater days
+of noontime shaded dreams than you’ve had seconds
+in all your life to swear such falsehoods on it;
+the smallest beetle hushed beneath its bark
+won’t hear that saw again till I’ve seen proof!
 
-<div class="speech">
-<p class="speaker">Paris</p>
-<p class="hanging">Very well, sir—stand down, de la Vigne.</p>
-<p class="hanging">The beetle sleeps a while; you’ll have proof.</p>
-<p class="hanging">Your tree will have its trial & its sentence,</p>
-<p class="hanging">& you’ll stand by to watch its execution.</p>
-</div>
+Paris
+Very well, sir—stand down, de la Vigne.
+The beetle sleeps a while; you’ll have proof.
+Your tree will have its trial & its sentence,
+& you’ll stand by to watch its execution.
 
-<div class="speech">
-<p class="speaker">Olden</p>
-<p class="hanging">No execution but exoneration.</p>
-</div>
+Olden
+No execution but exoneration.
 
-<div class="speech">
-<p class="speaker">Paris</p>
-<p class="hanging"><i>[aside]</i> Or both, so God intend it.</p>
-</div>
+Paris
+<i>[aside]</i> Or both, so God intend it.
 
-<div class="speech">
-<p class="speaker">Mayor</p>
-<p class="hanging">Let’s all clear out; we’ve had enough excitement.</p>
-<p class="hanging">It’s near eleven now; we’ll break for lunch</p>
-<p class="hanging">& reconvene the hour at Unity Hall.</p>
-<p class="hanging">We’ll hear the charges brought against our elm,</p>
-<p class="hanging">do justice in the name of Barnevelt.</p>
-</div>
+Mayor
+Let’s all clear out; we’ve had enough excitement.
+It’s near eleven now; we’ll break for lunch
+& reconvene the hour at Unity Hall.
+We’ll hear the charges brought against our elm,
+do justice in the name of Barnevelt.
 
-<p class="stage-direction">Exeunt.</p>
+[Exeunt.]
+```
 
-<p class="scene-title">Scæna Secunda</p>
+## Scæna Secunda
 
-<p class="stage-direction opening">Unity Hall. Villagers in assembly before Mayor, John of Oldenbarnevelt among them. John of Paris stands at front.</p>
+```play
+[Unity Hall. Villagers in assembly before Mayor, John of Oldenbarnevelt among them. John of Paris stands at front.]
 
-<div class="speech">
-<p class="speaker">Paris</p>
-<p class="hanging">Your love of the old elm is well attested;</p>
-<p class="hanging">but though its roots be ancient & revered,</p>
-<p class="hanging">its branches are put forth of rotting time.</p>
-<p class="hanging">They have been known in unaccustomed places</p>
-<p class="hanging">& undue times a certain procuration</p>
-<p class="hanging">of withered twigs to rain upon the heads</p>
-<p class="hanging">of those who walk beside von Steuben’s creek.</p>
-<p class="hanging">Its sticks grow thickly toward the mortal measure;</p>
-<p class="hanging">like Damoclean blades they threat your heads.</p>
-<p class="hanging">It was the fell misfortune of John Doe</p>
-<p class="hanging">to stray upon his scaffold unawares—</p>
-<p class="hanging">Chance, the eyeless headsman, struck him down;</p>
-<p class="hanging">soon his mystery meets with further practice,</p>
-<p class="hanging">for time does hone & multiply his arms.</p>
-<p class="hanging">Wherefore in respect of his great age,</p>
-<p class="hanging">in service of this village & its people,</p>
-<p class="hanging">the tired ox must now give o’er the yoke:</p>
-<p class="hanging">I move to vest in Monsieur de la Vigne</p>
-<p class="hanging">the power to fell your friend & late-grown foe,</p>
-<p class="hanging">that wolf-like stalked the throat of dear John Doe.</p>
-</div>
+Paris
+Your love of the old elm is well attested;
+but though its roots be ancient & revered,
+its branches are put forth of rotting time.
+They have been known in unaccustomed places
+& undue times a certain procuration
+of withered twigs to rain upon the heads
+of those who walk beside von Steuben’s creek.
+Its sticks grow thickly toward the mortal measure;
+like Damoclean blades they threat your heads.
+It was the fell misfortune of John Doe
+to stray upon his scaffold unawares—
+Chance, the eyeless headsman, struck him down;
+soon his mystery meets with further practice,
+for time does hone & multiply his arms.
+Wherefore in respect of his great age,
+in service of this village & its people,
+the tired ox must now give o’er the yoke:
+I move to vest in Monsieur de la Vigne
+the power to fell your friend & late-grown foe,
+that wolf-like stalked the throat of dear John Doe.
 
-<div class="speech">
-<p class="speaker">Olden</p>
-<p class="hanging">The Parisian-American bellows accusations</p>
-<p class="hanging">against our elm, but yet his proofs are dumb.</p>
-<p class="hanging">Show one leaf with blood in its veins & you</p>
-<p class="hanging">may whittle a stake of the trunk & burn the branches</p>
-<p class="hanging">in effigy of century-knotted witches;</p>
-<p class="hanging">but else admit them sages’ wizened fingers.</p>
-</div>
+Olden
+The Parisian-American bellows accusations
+against our elm, but yet his proofs are dumb.
+Show one leaf with blood in its veins & you
+may whittle a stake of the trunk & burn the branches
+in effigy of century-knotted witches;
+but else admit them sages’ wizened fingers.
 
-<div class="speech">
-<p class="speaker">Paris</p>
-<p class="hanging">Not one leaf or thousand will I show you,</p>
-<p class="hanging">but pulp enough to people the yellow pages!</p>
-</div>
+Paris
+Not one leaf or thousand will I show you,
+but pulp enough to people the yellow pages!
 
-<p class="stage-direction">Enter two files of three men each, bearing a tarp-covered object. John de la Vigne follows procession with chainsaw sheathed.</p>
+[Enter two files of three men each, bearing a tarp-covered object. John de la Vigne follows procession with chainsaw sheathed.]
 
-<div class="speech">
-<p class="speaker">Mayor</p>
-<p class="hanging">What’s this you bring before us, Mister Paris?</p>
-</div>
+Mayor
+What’s this you bring before us, Mister Paris?
 
-<div class="speech">
-<p class="speaker">Paris</p>
-<p class="hanging">Behold, your killer!</p>
-<p class="stage-direction">Tarp removed with flourish, revealing bloodied treelimb underneath.</p>
-<p class="hanging">This limb you see before you’s of an elm,</p>
-<p class="hanging">the blood upon it doubtless of John Doe.</p>
-<p class="hanging">The child’s bark confesses how he’s got;</p>
-<p class="hanging">the foul fondue he drips of cries his rot!</p>
-</div>
+Paris
+Behold, your killer!
+[Tarp removed with flourish, revealing bloodied treelimb underneath.]
+This limb you see before you’s of an elm,
+the blood upon it doubtless of John Doe.
+The child’s bark confesses how he’s got;
+the foul fondue he drips of cries his rot!
 
-<div class="speech">
-<p class="speaker">Olden</p>
-<p class="hanging">Friends & neighbors, peace! This is no proof.</p>
-<p class="hanging">We neither know this elm’s an arm of ours,</p>
-<p class="hanging">nor, if a hand, by whose it is besmeared.</p>
-</div>
+Olden
+Friends & neighbors, peace! This is no proof.
+We neither know this elm’s an arm of ours,
+nor, if a hand, by whose it is besmeared.
 
-<div class="speech">
-<p class="speaker">Paris</p>
-<p class="hanging">Not of hand but head it shaved this hair;</p>
-<p class="hanging">think yours be safer, Oldenbarnevelt?</p>
-</div>
+Paris
+Not of hand but head it shaved this hair;
+think yours be safer, Oldenbarnevelt?
 
-<div class="speech">
-<p class="speaker">First Villager</p>
-<p class="hanging">The elm drops sticks in Boon Street every spring!</p>
-</div>
+First Villager
+The elm drops sticks in Boon Street every spring!
 
-<div class="speech">
-<p class="speaker">Second Villager</p>
-<p class="hanging">That’s right; its leaves are always on my lawn!</p>
-</div>
+Second Villager
+That’s right; its leaves are always on my lawn!
 
-<div class="speech">
-<p class="speaker">Third Villager</p>
-<p class="hanging">Before too long the whole thing’s bound to fall!</p>
-</div>
+Third Villager
+Before too long the whole thing’s bound to fall!
 
-<div class="speech">
-<p class="speaker">Mayor</p>
-<p class="hanging">A man is dead; before we lay this tree</p>
-<p class="hanging">to rest beside him, we had best rule out</p>
-<p class="hanging">a killer with a quicker means of fleeing.</p>
-</div>
+Mayor
+A man is dead; before we lay this tree
+to rest beside him, we had best rule out
+a killer with a quicker means of fleeing.
 
-<div class="speech">
-<p class="speaker">Paris</p>
-<p class="hanging">O, let us not forget the man is dead!</p>
-<p class="hanging">He cannot stand or speak against his murder;</p>
-<p class="hanging">his blood cries out—but cries come out of mouths,</p>
-<p class="hanging">& his is shut somewhere it won’t be heard.</p>
-<p class="hanging">If man did this, he’s some low slinking beast;</p>
-<p class="hanging">yet if a man, let justice be his snare;</p>
-<p class="hanging">but while you lime the elm branch for your bird,</p>
-<p class="hanging">eye closely how its hundred tridents stare.</p>
-<p class="hanging">Again storms stir in heaven’s clouded womb,</p>
-<p class="hanging">the heirs sprung of our late-departed woes—</p>
-<p class="hanging">should Æolus once more the drawstrings loose,</p>
-<p class="hanging">dark Death at elmshaft’s end will dart his throes.</p>
-<p class="hanging">The saw stands ready; but one thing is needful:</p>
-<p class="hanging">say the word & fell this festering evil!</p>
-</div>
+Paris
+O, let us not forget the man is dead!
+He cannot stand or speak against his murder;
+his blood cries out—but cries come out of mouths,
+& his is shut somewhere it won’t be heard.
+If man did this, he’s some low slinking beast;
+yet if a man, let justice be his snare;
+but while you lime the elm branch for your bird,
+eye closely how its hundred tridents stare.
+Again storms stir in heaven’s clouded womb,
+the heirs sprung of our late-departed woes—
+should Æolus once more the drawstrings loose,
+dark Death at elmshaft’s end will dart his throes.
+The saw stands ready; but one thing is needful:
+say the word & fell this festering evil!
 
-<div class="speech">
-<p class="speaker">Villagers</p>
-<p class="hanging">His head be stricken off!</p>
-<p class="hanging">The elm tree falls this thirteenth morn of May!</p>
-</div>
+Villagers
+His head be stricken off!
+The elm tree falls this thirteenth morn of May!
 
-<div class="speech">
-<p class="speaker">Mayor</p>
-<p class="hanging">You’d pursue a tree before a killer?</p>
-<p class="hanging">A man by now could chalk the county line.</p>
-<p class="hanging">Meanwhile the elm’s not grown or stooped an inch;</p>
-<p class="hanging">but one escapes—which would you see released?</p>
-</div>
+Mayor
+You’d pursue a tree before a killer?
+A man by now could chalk the county line.
+Meanwhile the elm’s not grown or stooped an inch;
+but one escapes—which would you see released?
 
-<div class="speech">
-<p class="speaker">Villagers</p>
-<p class="hanging">The elm tree falls this thirteenth morn of May!</p>
-</div>
+Villagers
+The elm tree falls this thirteenth morn of May!
 
-<div class="speech">
-<p class="speaker">Olden</p>
-<p class="hanging">This discourse is bred of ill intention;</p>
-<p class="hanging">a blank & sanded desert run to nothing…</p>
-</div>
+Olden
+This discourse is bred of ill intention;
+a blank & sanded desert run to nothing…
 
-<div class="speech">
-<p class="speaker">Mayor</p>
-<p class="hanging">I wash my hands of all this sap—see to it.</p>
-</div>
+Mayor
+I wash my hands of all this sap—see to it.
 
-<p class="stage-direction">Exeunt Johns of Paris & la Vigne, leading the procession of the limb. Villagers follow behind.</p>
+[Exeunt Johns of Paris & la Vigne, leading the procession of the limb. Villagers follow behind.]
+```
 
-<p class="scene-title">Scæna Tertia</p>
+## Scæna Tertia
 
-<p class="stage-direction opening">Before Elm Tree. Enter Johns of Paris & la Vigne in procession with Villagers.</p>
+```play
+[Before Elm Tree. Enter Johns of Paris & la Vigne in procession with Villagers.]
 
-<div class="speech">
-<p class="speaker">Paris</p>
-<p class="hanging">The time approaches, Monsieur de la Vigne.</p>
-<p class="hanging">Stitch this bloody arm upon its body,</p>
-<p class="hanging">that it may share in judgment of the whole.</p>
-<p class="stage-direction">Limb hoisted up & nailed to Elm Tree.</p>
-<p class="hanging">The crimes against you, Oldenbarnevelt,</p>
-<p class="hanging">be expiated on this ancient tree,</p>
-<p class="hanging">whose trunk is stricken through to give you peace.</p>
-</div>
+Paris
+The time approaches, Monsieur de la Vigne.
+Stitch this bloody arm upon its body,
+that it may share in judgment of the whole.
+[Limb hoisted up & nailed to Elm Tree.]
+The crimes against you, Oldenbarnevelt,
+be expiated on this ancient tree,
+whose trunk is stricken through to give you peace.
 
-<p class="stage-direction">John de la Vigne starts chainsaw. Enter John of Oldenbarnevelt.</p>
+[John de la Vigne starts chainsaw. Enter John of Oldenbarnevelt.]
 
-<div class="speech">
-<p class="speaker">Olden</p>
-<p class="hanging">If all the nails that pin these calumnies</p>
-<p class="hanging">upon the bark & flesh of our old elm</p>
-<p class="hanging">bring not a touch of crimson to your cheeks,</p>
-<p class="hanging">God banish us this second Eden’s bower!</p>
-<p class="hanging">That tree stood tall before the day when Holland’s</p>
-<p class="hanging">Boon arrived to build our village, seeking</p>
-<p class="hanging">profit by the maple’s vernal nectar.</p>
-<p class="hanging">In all its seasons, blow what winds may blow,</p>
-<p class="hanging">it never bent before the tempest fury,</p>
-<p class="hanging">never dropped the handle of an axe—</p>
-<p class="hanging">yet now we’re to believe it whet the blade</p>
-<p class="hanging">that cleaved the crown & life of our poor stranger?</p>
-<p class="hanging">Are we resigned that Fate roused John Doe sleeping,</p>
-<p class="hanging">led him by the hand through night-thick maze</p>
-<p class="hanging">unseeing but for bolts that cracked the ær?</p>
-<p class="hanging">that she, together with our reverend elm,</p>
-<p class="hanging">played hark & herald masked unverily,</p>
-<p class="hanging">& sent his soul to God without a prayer?</p>
-<p class="hanging">Then pray the tree make all its arms an army—</p>
-<p class="hanging">its three & thirty wounds be well avenged!</p>
-</div>
+Olden
+If all the nails that pin these calumnies
+upon the bark & flesh of our old elm
+bring not a touch of crimson to your cheeks,
+God banish us this second Eden’s bower!
+That tree stood tall before the day when Holland’s
+Boon arrived to build our village, seeking
+profit by the maple’s vernal nectar.
+In all its seasons, blow what winds may blow,
+it never bent before the tempest fury,
+never dropped the handle of an axe—
+yet now we’re to believe it whet the blade
+that cleaved the crown & life of our poor stranger?
+Are we resigned that Fate roused John Doe sleeping,
+led him by the hand through night-thick maze
+unseeing but for bolts that cracked the ær?
+that she, together with our reverend elm,
+played hark & herald masked unverily,
+& sent his soul to God without a prayer?
+Then pray the tree make all its arms an army—
+its three & thirty wounds be well avenged!
 
-<p class="stage-direction">Exit John of Oldenbarnevelt. John de la Vigne cuts Elm Tree; a cloud of sawdust plumes. After, only Villagers remain.</p>
+[Exit John of Oldenbarnevelt. John de la Vigne cuts Elm Tree; a cloud of sawdust plumes. After, only Villagers remain.]
 
-<div class="speech">
-<p class="speaker">Elm Tree</p>
-<p class="hanging">O, O, O, O! <i>[Dies.]</i></p>
-</div>
+Elm Tree
+O, O, O, O! <i>[Dies.]</i>
 
-<div class="speech">
-<p class="speaker">Villagers</p>
-<p class="hanging">Pardon! O, pardon too late! Forgive us!</p>
-</div>
+Villagers
+Pardon! O, pardon too late! Forgive us!
 
-<p class="stage-direction">Enter Mayor.</p>
+[Enter Mayor.]
 
-<div class="speech">
-<p class="speaker">Mayor</p>
-<p class="hanging">Come now, let these bones be taken up</p>
-<p class="hanging">& laid out on the field to rest in honor;</p>
-<p class="hanging">but let that limb inter some nameless place,</p>
-<p class="hanging">that bathed in John Doe’s blood & now its own.</p>
-<p class="stage-direction">Mayor kneels beside the limb.</p>
-<p class="hanging">It wears the outward semblance of the rest,</p>
-<p class="hanging">but to our elm it is no honest heir;</p>
-<p class="hanging">peel back its bark & see—O, see deceit!</p>
-<p class="hanging">John, where are your beetles, that so deeply</p>
-<p class="hanging">lined the ancient brow of our old friend?</p>
-<p class="hanging">that dug their winding channels ’neath his raiment</p>
-<p class="hanging">& scurry in their labyrinths even now?</p>
-<p class="hanging">The sinews of this limb bear not a line!</p>
-<p class="stage-direction">Mayor rises.</p>
-<p class="hanging">Fell monster, by what lure’s perfumed twitch</p>
-<p class="hanging">were your feet drawn to tread our watered path?—</p>
-<p class="hanging">A fear does shake me that those twin-like Johns</p>
-<p class="hanging">did spill with gnashing chains more sap than this—</p>
-<p class="hanging">Oldenbarnevelt, what fruits are these</p>
-<p class="hanging">that stain your lips, & where the snakes that tempted?</p>
-<p class="hanging">We’ll search their pit, though it be Hell’s tenth gyre.</p>
-<p class="hanging">But first, we mourn our elm with self-grown pyre.</p>
-</div>
+Mayor
+Come now, let these bones be taken up
+& laid out on the field to rest in honor;
+but let that limb inter some nameless place,
+that bathed in John Doe’s blood & now its own.
+[Mayor kneels beside the limb.]
+It wears the outward semblance of the rest,
+but to our elm it is no honest heir;
+peel back its bark & see—O, see deceit!
+John, where are your beetles, that so deeply
+lined the ancient brow of our old friend?
+that dug their winding channels ’neath his raiment
+& scurry in their labyrinths even now?
+The sinews of this limb bear not a line!
+[Mayor rises.]
+Fell monster, by what lure’s perfumed twitch
+were your feet drawn to tread our watered path?—
+A fear does shake me that those twin-like Johns
+did spill with gnashing chains more sap than this—
+Oldenbarnevelt, what fruits are these
+that stain your lips, & where the snakes that tempted?
+We’ll search their pit, though it be Hell’s tenth gyre.
+But first, we mourn our elm with self-grown pyre.
 
-<p class="stage-direction">Exeunt with a dead march.</p>
-
-</div>
+[Exeunt with a dead march.]
+```

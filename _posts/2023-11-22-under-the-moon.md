@@ -6,16 +6,18 @@ keywords: verse, poetry, blank verse, Yeats
 ---
 
 <p><i>Under the Moon Reading Yeats' "Under the Moon"</i></p>
-<br>
-<p class="hanging">The waters of the ground are hung in air.</p>
-<p class="hanging">The porchlights fashion diadems of gold,</p>
-<p class="hanging">the moon plaits hers of silver in hair that drops like tears.</p>
-<p class="hanging">The trees are rivers black in the river Night—</p>
-<p class="hanging">run slow to seem asleep, trickle as to seem</p>
-<p class="hanging">a corse of dreams, let blood by the leeches of time.</p>
-<br>
-<p class="hanging">Stirring now, the purpling tongues of poets;</p>
-<p class="hanging">memory plies her constellating art.</p>
-<p class="hanging">Yet all things run together—the elixir is a healer not of us.</p>
-<p class="hanging">It is drunk by the earth to the last, the very last;</p>
-<p class="hanging">the sun will come & find no mist to burn.</p>
+
+```verse
+The waters of the ground are hung in air.
+The porchlights fashion diadems of gold,
+the moon plaits hers of silver in hair that drops like tears.
+The trees are rivers black in the river Night—
+run slow to seem asleep, trickle as to seem
+a corse of dreams, let blood by the leeches of time.
+
+Stirring now, the purpling tongues of poets;
+memory plies her constellating art.
+Yet all things run together—the elixir is a healer not of us.
+It is drunk by the earth to the last, the very last;
+the sun will come & find no mist to burn.
+```
