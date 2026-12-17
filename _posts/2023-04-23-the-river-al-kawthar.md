@@ -5,15 +5,17 @@ description: A few lines of verse on a website.
 keywords: verse, poetry, blank verse
 ---
 
-<p class="hanging">I am a child for whom the pages are not less than the book,</p>
-<p class="hanging">for whom days are not smaller than dreams.</p>
-<p class="hanging">Yesterday in a prophet's dream I read of Al-Kawthar,</p>
-<p class="hanging">which means the abundant & God-given good</p>
-<p class="hanging">or perhaps a single river in Paradise.</p>
-<p class="hanging">But all rivers are the river Platonic, the river of the mind of God;</p>
-<p class="hanging">in Chios he sang of a god who was a river, of his wrath.</p>
-<p class="hanging">And what is the river that circles the world but a mirror?</p>
-<p class="hanging">Ocean may be ocean or the ungraspable phantom of life,</p>
-<p class="hanging">all her intangible malice but a white ubiquitous whale;</p>
-<p class="hanging">& I may be a morsel in her belly, carried unaware to Nineveh</p>
-<p class="hanging">to be reborn a symbol & a sign.</p>
+```verse
+I am a child for whom the pages are not less than the book,
+for whom days are not smaller than dreams.
+Yesterday in a prophet's dream I read of Al-Kawthar,
+which means the abundant & God-given good
+or perhaps a single river in Paradise.
+But all rivers are the river Platonic, the river of the mind of God;
+in Chios he sang of a god who was a river, of his wrath.
+And what is the river that circles the world but a mirror?
+Ocean may be ocean or the ungraspable phantom of life,
+all her intangible malice but a white ubiquitous whale;
+& I may be a morsel in her belly, carried unaware to Nineveh
+to be reborn a symbol & a sign.
+```

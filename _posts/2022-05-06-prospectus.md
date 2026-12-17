@@ -4,17 +4,20 @@ categories: [Verse]
 description: A few lines of verse on a website.
 keywords: verse, poetry, blank verse
 ---
-<p class="hanging">I’ve moved to a new town of late—</p>
-<p class="hanging">a suburb place, hemmed by septentrion highways</p>
-<p class="hanging">& fields of corn that stretch the south queen’s way.</p>
-<p class="hanging">I’ve started running streets at night—</p>
-<p class="hanging">the side streets with no signs of enterprise.</p>
-<p class="hanging">But I hear as I run from pole to pole,</p>
-<p class="hanging">from wires slack then cresting overhead,</p>
-<p class="hanging">the hidden commerce coursing through the lines.</p>
-<p class="hanging">The streetlights hum like bugs,</p>
-<p class="hanging">the houses through their windows softly breathing</p>
-<p class="hanging">fan the sidewalks’ low moon-kindled lustre.</p>
-<p class="hanging">My shadow follows feet with lights their lead;</p>
-<p class="hanging">I am a gust, a wreck on the quiet rolling</p>
-<p class="hanging">of the waves that lap the treetops overhead.</p>
+
+```verse
+I’ve moved to a new town of late—
+a suburb place, hemmed by septentrion highways
+& fields of corn that stretch the south queen’s way.
+I’ve started running streets at night—
+the side streets with no signs of enterprise.
+But I hear as I run from pole to pole,
+from wires slack then cresting overhead,
+the hidden commerce coursing through the lines.
+The streetlights hum like bugs,
+the houses through their windows softly breathing
+fan the sidewalks’ low moon-kindled lustre.
+My shadow follows feet with lights their lead;
+I am a gust, a wreck on the quiet rolling
+of the waves that lap the treetops overhead.
+```

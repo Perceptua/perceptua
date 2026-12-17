@@ -6,101 +6,95 @@ keywords: verse, poetry, dihedral, group
 ---
 
 <div class="dihedral-container">
-    <div class="dihedral-item">
-        <p class="hanging">
-            Cartographers of valleyed time, you
-        </p>
-        <p class="hanging">
-            take in your mouths quotations, words old
-        </p>
-        <p class="hanging">
-            men have spoken in sky-fed rivers.
-        </p>
-    </div>
-    <div class="dihedral-item dihedral-img">
-        <img src="/static/images/D_3_R_0.png" alt="R_0">
-    </div>
+<div class="dihedral-item">
+
+```verse
+Cartographers of valleyed time, you
+take in your mouths quotations, words old
+men have spoken in sky-fed rivers.
+```
+
 </div>
+<div class="dihedral-item dihedral-img">
+<img src="/static/images/D_3_R_0.png" alt="R_0">
+</div>
+</div>
+
 <div class="dihedral-container">
-    <div class="dihedral-item">
-        <p class="hanging">
-            Quotations break on the narrow necks
-        </p>
-        <p class="hanging">
-            adorned with rivers, unmake the worlds
-        </p>
-        <p class="hanging">
-            & the maps of old cartographers.
-        </p>
-    </div>
-    <div class="dihedral-item dihedral-img">
-        <img src="/static/images/D_3_R_120.png" alt="R_120">
-    </div>
+<div class="dihedral-item">
+
+```verse
+Quotations break on the narrow necks
+adorned with rivers, unmake the worlds
+& the maps of old cartographers.
+```
+
 </div>
+<div class="dihedral-item dihedral-img">
+<img src="/static/images/D_3_R_120.png" alt="R_120">
+</div>
+</div>
+
 <div class="dihedral-container">
-    <div class="dihedral-item">
-        <p class="hanging">
-            Rivers slip their fetters in the night.
-        </p>
-        <p class="hanging">
-            You young cartographers find virgin
-        </p>
-        <p class="hanging">
-            senses floating in old quotations.
-        </p>
-    </div>
-    <div class="dihedral-item dihedral-img">
-        <img src="/static/images/D_3_R_240.png" alt="R_240">
-    </div>
+<div class="dihedral-item">
+
+```verse
+Rivers slip their fetters in the night.
+You young cartographers find virgin
+senses floating in old quotations.
+```
+
 </div>
+<div class="dihedral-item dihedral-img">
+<img src="/static/images/D_3_R_240.png" alt="R_240">
+</div>
+</div>
+
 <div class="dihedral-container">
-    <div class="dihedral-item">
-        <p class="hanging">
-            Cartographers! To what end are you
-        </p>
-        <p class="hanging">
-            plodding these rivers? A wearing oar
-        </p>
-        <p class="hanging">
-            will not twice tongue the same quotation.
-        </p>
-    </div>
-    <div class="dihedral-item dihedral-img">
-        <img src="/static/images/D_3_S_1.png" alt="S_1">
-    </div>
+<div class="dihedral-item">
+
+```verse
+Cartographers! To what end are you
+plodding these rivers? A wearing oar
+will not twice tongue the same quotation.
+```
+
 </div>
+<div class="dihedral-item dihedral-img">
+<img src="/static/images/D_3_S_1.png" alt="S_1">
+</div>
+</div>
+
 <div class="dihedral-container">
-    <div class="dihedral-item">
-        <p class="hanging">
-            Rivers spew old words from their mouths. They
-        </p>
-        <p class="hanging">
-            come again quotations on the clouds,
-        </p>
-        <p class="hanging">
-            but heaven needs no cartographers.
-        </p>
-    </div>
-    <div class="dihedral-item dihedral-img">
-        <img src="/static/images/D_3_S_2.png" alt="S_2">
-    </div>
+<div class="dihedral-item">
+
+```verse
+Rivers spew old words from their mouths. They
+come again quotations on the clouds,
+but heaven needs no cartographers.
+```
+
 </div>
+<div class="dihedral-item dihedral-img">
+<img src="/static/images/D_3_S_2.png" alt="S_2">
+</div>
+</div>
+
 <div class="dihedral-container">
-    <div class="dihedral-item">
-        <p class="hanging">
-            Quotations crowd the skies, threatening
-        </p>
-        <p class="hanging">
-            deluge to cartographers. Who will
-        </p>
-        <p class="hanging">
-            dredge their images from the rivers?
-        </p>
-    </div>
-    <div class="dihedral-item dihedral-img">
-        <img src="/static/images/D_3_S_3.png" alt="S_3">
-    </div>
+<div class="dihedral-item">
+
+```verse
+Quotations crowd the skies, threatening
+deluge to cartographers. Who will
+dredge their images from the rivers?
+```
+
 </div>
+<div class="dihedral-item dihedral-img">
+<img src="/static/images/D_3_S_3.png" alt="S_3">
+</div>
+</div>
+
 <div class="section-container" id="formal-note-container">
     <div class="section-header" id="formal-note">
         <h3>

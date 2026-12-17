@@ -40,6 +40,71 @@ layout and permalink from `_posts/_posts.11tydata.js`.
 Posts are published at `/{category}/{slug}.html`, e.g.
 `/verse/october-sestina.html`.
 
+### Verse
+
+Write a poem as plain text in a `verse` block: one verse line per line, with a
+blank line between stanzas. Lines that wrap on a narrow screen get a hanging
+indent. Italics, links, and entities like `&numero;` work inside it.
+
+````markdown
+```verse
+Dropped from living ash,
+sticks of ash arranged on husks & grasses—
+
+Sticks of ash arranged on husks & grasses,
+their bark undone like a strap—
+```
+````
+
+### Plays
+
+Write a scene in a `play` block, with a blank line between speeches. The first
+line of a speech is the speaker's name and the rest are verse lines, so a speech
+can't have a blank line inside it. A line in square brackets is a stage
+direction, on its own or in the middle of a speech; one that opens the block is
+centered.
+
+````markdown
+```play
+[Unity Hall. Villagers in assembly before Mayor.]
+
+Mayor
+What’s this you bring before us, Mister Paris?
+
+Paris
+Behold, your killer!
+[Tarp removed with flourish, revealing bloodied treelimb underneath.]
+This limb you see before you’s of an elm,
+the blood upon it doubtless of John Doe.
+```
+````
+
+### Sectioned posts
+
+For a long piece in parts, add `layout: sectioned` to the front matter. Each
+`##` heading becomes a section that readers open and close; `###` headings title
+the pieces inside it, and anything before the first `##` is an always-visible
+introduction.
+
+```markdown
+---
+title: Pantoumology
+layout: sectioned
+categories: [Verse]
+---
+
+An introduction.
+
+## Summer
+
+### Pantoum 11
+
+...
+```
+
+Each section can be linked to by its heading, e.g.
+`/verse/pantoumology.html#summer` opens Summer.
+
 `browse.liquid` generates the listing pages, one per category and sort order,
 from post front matter at build time:
 
