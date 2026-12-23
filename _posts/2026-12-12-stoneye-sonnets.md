@@ -36,3 +36,22 @@ To be of muter form, of shape approaching perfect shapelessness—
 Play pilot on the searchless deep, bring names again in earshot;
 Though full of holes & strained my speech will gather them to shore.
 ```
+
+## 2
+
+```verse
+The docket is long, & the day will pass its judgments—what is
+Truth & the like—& reality is settled by accretion.
+A little more is known of "the things that are," or at least more is said
+Of what is said. That I say of you has precedent, but is set down entire
+In no roll; our tongues have no true palindromes,
+And time's proposed circles everywhere are bitten asymmetric.
+I rehearse my talk of you in the day's unperfect mirror, see all
+So altered that my sight seems to obscure; no memory will answer
+For the start of your unlikeness to yourself: a germ shot up
+And flowering in change. Each day you reincorporate;
+Your shadow grows a larger institution, subsuming all
+I'd made articulate—& now words seem the pale images of facts.
+The distending hours fat themselves on all they gather of you;
+What little remains for sonnets I must glean of the wasted crop.
+```
