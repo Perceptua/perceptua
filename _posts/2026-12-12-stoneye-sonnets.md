@@ -6,7 +6,7 @@ description: Verse from the 154 Stoneye Sonnets.
 keywords: verse, poetry, sonnet, name, Stoneye
 ---
 
-Stoneye Sonnets are so named for the place of their composition in the eye of Millstone Road, where my wife & I have made our home. Collected here are all those prepared for the reader's eye, along with a brief apology for their departures from those formal characteristics traditionally ascribed to the sonnet.
+Stoneye Sonnets are so named for the place of their composition in the eye of Millstone Road, where my wife & I have made our home. Collected here are all those prepared for the eye of the reader, along with a brief apology for their departures from those formal characteristics traditionally ascribed to the sonnet.
 
 ## Note on the Form
 
