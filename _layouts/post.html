@@ -2,7 +2,8 @@
 layout: default
 ---
 
-<p class="info right" style="margin-right:1em;">{{ page.date | postDate }}</p>
+<article class="post">
+<p class="info right">{{ page.date | postDate }}</p>
 
 <h2>{{ title }}</h2>
 
@@ -25,3 +26,4 @@ layout: default
     {% endfor %}
   </div>
 {% endif %}
+</article>

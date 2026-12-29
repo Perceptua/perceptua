@@ -396,14 +396,46 @@ html:not(.js) .js-only {
 	background-color: rgba(49, 90, 135, 0.21);
 }
 
-.text {
+/* The reading column: about 65-70 characters a line at full width. In rem, so
+   it follows the reader's browser font size. */
+.post {
 	width: 90%;
-	margin: 0.5em auto;
+	max-width: 40rem;
+	margin: 0 auto;
 }
 
+.post > h2 {
+	text-wrap: balance;
+}
+
+/* 18px on phones, growing to 20px on wider screens. Hyphenation keeps the
+   justified lines from opening wide gaps between words. */
 .text {
+	margin: 1em 0;
+	font-size: clamp(1.125rem, 1.05rem + 0.35vw, 1.25rem);
+	line-height: 1.6;
 	text-align: justify;
-	margin: 1em auto;
+	-webkit-hyphens: auto;
+	hyphens: auto;
+}
+
+/* Lines set by hand keep their own spacing and are never hyphenated. */
+.verse, .play, .epigraph, .personae, .dihedral-container {
+	line-height: normal;
+	-webkit-hyphens: manual;
+	hyphens: manual;
+}
+
+/* Verse here shares its row with a diagram, so it stays small enough to fit. */
+.dihedral-container {
+	font-size: 1rem;
+}
+
+/* On phones, verse stays at 16px so that fewer of its lines wrap. */
+@media screen and (max-width: 599px) {
+	.verse, .play, .epigraph, .personae {
+		font-size: 1rem;
+	}
 }
 
 .title, .medium {
@@ -420,7 +452,8 @@ html:not(.js) .js-only {
 }
 
 .related-posts {
-	margin-left: 1em;
+	margin: 2em 0;
+	line-height: 1.6;
 }
 
 
@@ -684,25 +717,16 @@ html:not(.js) .js-only {
 	body:before {
 		width: 66%;
 	}
-	.text {
-		width: 75%;
-	}
 }
 
 @media screen and (min-width: 992px) {
 	body:before {
 		width: 50%;
 	}
-	.text {
-		width: 66%;
-	}
 }
 
 @media screen and (min-width: 1200px) {
 	body:before {
 		width: 33%;
-	}
-	.text {
-		width: 50%;
 	}
 }
