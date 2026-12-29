@@ -42,7 +42,7 @@ Though full of holes & strained my speech will gather them to shore.
 ```verse
 The docket is long, & the day will pass its judgments—what is
 Truth & the like—& reality is settled by accretion.
-A little more is known of "the things that are," or at least more is said
+A little more is known of the things that are, or at least more is said
 Of what is said. That I say of you has precedent, but is set down entire
 In no roll; our tongues have no true palindromes,
 And time's proposed circles everywhere are bitten asymmetric.
