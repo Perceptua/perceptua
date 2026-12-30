@@ -22,18 +22,18 @@ In the classical sonata form, themes are stated, developed, & recapitulated. So 
 
 ```verse
 Names are all of the past, or nearly so;
-Only by great effort do they reach the hour's surface
+Only by great effort do they surface to the hour
 And as nightcrawlers with their heads advanced the burrows
 Grope about for things to drag below.
-It is the saying calls them up; the mouth's cavern stalls their dissipation
-In the light that cleaves concatenated air.
-Moments & their parts demand this heaviness of us,
-That habit, habitant, & habitation bound themselves a space against the void.
-Yet over it again, & best-stuffed space will turn out empty pockets;
-I sought bright names to populate these sonnets, but all's shade in this my lesser light.
+It is the saying calls them up; the mouth's cavern
+Stalls their dissipation in the daylight.
+Your name demands this heaviness of me:
+Its body be extended, bubbled up toward the surface,
+Hauled out & divided from the waters.
+So I'm casting for you under memory's lesser light—
 Strange light, that shows the world I knew in the candid sun
-To be of muter form, of shape approaching perfect shapelessness—
-Play pilot on the searchless deep, bring names again in earshot;
+An unconfiding shade: be light enough for resurrecting names.
+And you, run all your syllables in one pen;
 Though full of holes & strained my speech will gather them to shore.
 ```
 
