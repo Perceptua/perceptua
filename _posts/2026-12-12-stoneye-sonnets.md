@@ -26,11 +26,11 @@ Only by great effort do they surface to the hour
 And as nightcrawlers with their heads advanced the burrows
 Grope about for things to drag below.
 It is the saying calls them up; the mouth's cavern
-Stalls their dissipation in the daylight.
-Your name demands this heaviness of me:
-Its body be extended, bubbled up toward the surface,
+Stalls their sinking back to darker places.
+Now this yoke is on my tongue:
+Your name be borne & bubbled to the surface,
 Hauled out & divided from the waters.
-So I'm casting for you under memory's lesser light—
+I'm casting for you under memory's lesser light—
 Strange light, that shows the world I knew in the candid sun
 An unconfiding shade: be light enough for resurrecting names.
 And you, run all your syllables in one pen;
